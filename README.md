@@ -1,4 +1,4 @@
-# Karim Fattah portfolio (preview)
+# Karim Fattah portfolio
 
 View it at https://karimfattahhh.github.io/karim-fattah/
 
